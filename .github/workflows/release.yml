@@ -34,7 +34,7 @@ jobs:
 
       # generate a github release
       - name: Publish Release Notes
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           publish: true
           tag: ${{ env.RELEASE_VERSION }}
